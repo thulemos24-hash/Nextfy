@@ -4,7 +4,7 @@
    Exemplo: 5534999999999
    ========================================================= */
 
-const NEXTFY_WHATSAPP_NUMBER = "5500000000000";
+const NEXTFY_WHATSAPP_NUMBER = "5533999329833";
 
 const body = document.body;
 const menuToggle = document.querySelector(".menu-toggle");
